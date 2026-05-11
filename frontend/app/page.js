@@ -30,13 +30,13 @@ export default function Home() {
         <div className="mt-8 flex flex-col sm:flex-row gap-4 w-full sm:w-auto justify-center">
 
           <Link href="/dashboard">
-            <button className="w-full sm:w-auto px-6 py-3 rounded-xl bg-gradient-to-r from-purple-500 to-cyan-500 font-semibold shadow-lg hover:scale-105 active:scale-95 transition">
+            <button className="w-full sm:w-auto  px-6 py-3 rounded-xl bg-gradient-to-r from-purple-500 to-cyan-500 font-semibold shadow-lg hover:scale-105 active:scale-95 transition cursor-pointer">
               Go to Dashboard
             </button>
           </Link>
 
           <Link href="/register">
-            <button className="w-full sm:w-auto px-6 py-3 rounded-xl border border-white/30 hover:bg-white/10 transition">
+            <button className="w-full sm:w-auto px-6 py-3 rounded-xl border border-white/30 hover:bg-white/10 transition cursor-pointer">
               Create Account
             </button>
           </Link>
